@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuadDrive - 变形机甲战车</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        
+        <div id="ui-layer">
+            <div id="mode-indicator">
+                <div class="mode active" data-mode="standard">标准模式 (1)</div>
+                <div class="mode" data-mode="crab">蟹行模式 (2)</div>
+                <div class="mode" data-mode="tank">坦克模式 (3)</div>
+                <div class="mode" data-mode="drift">漂移模式 (空格)</div>
+            </div>
+            
+            <div id="controls">
+                <h3>操作说明</h3>
+                <p><strong>WASD</strong> - 移动</p>
+                <p><strong>1</strong> - 标准模式</p>
+                <p><strong>2</strong> - 蟹行模式</p>
+                <p><strong>3</strong> - 坦克模式</p>
+                <p><strong>空格</strong> - 漂移模式</p>
+                <p><strong>Q/E</strong> - 切换速度档位</p>
+            </div>
+            
+            <div id="debug-info">
+                <p>速度: <span id="speed">0</span></p>
+                <p>角度: <span id="angle">0</span></p>
+                <p>X: <span id="posX">0</span></p>
+                <p>Y: <span id="posY">0</span></p>
+                <p>档位: <span id="speedLevel" style="font-weight: bold;">中速</span></p>
+            </div>
+        </div>
+    </div>
+    
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
